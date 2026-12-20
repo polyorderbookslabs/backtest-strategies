@@ -56,7 +56,7 @@ return results.
 
 ## History window
 
-Free-tier API keys cover roughly the last three days of history, so these
+Free-tier API keys cover roughly the last day of history, so these
 strategies are designed for recent resolved markets (the default discovery
 samples the most recent resolved markets matching the coin/type prefix). For
 longer horizons, use a paid plan and pass `--start`/`--end` inside the covered
